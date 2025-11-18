@@ -4,15 +4,13 @@ Hi, I'm Muzammil
 - Exploring Open Source & preparing for future opportunities.  
 - Interested in Backend, AI/ML, and   real-world problem solving. 
 
-* Tech Stack (Learning & Using)
+* Tech Stack (Learning)
 - Python
 - Git & GitHub
 - Data Structures & Algorithms
 - Basics of Web Development (HTML/CSS/JS)
 
- What I'm currently working on
-- Building  projects to strengthen Python, logic & development skills.
-- Learning open-source contribution step-by-step.  
+ What I'm currently working   
 - Improving Git/GitHub workflow & documentation.
 
 
